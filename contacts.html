@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — IT Школа</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--Навигация-->
+    <header class="header">
+        <div class="container">
+           <div class="imgLogo"><img src="images/logo.png" alt="Логотип" width="128" height="128"></div>
+           <div class="logo">IT Школа - FRONT START</div>
+           <nav class="nav">
+            <ul class="nav-menu">
+                <li><a href="index.html#home">Главная</a></li>
+                <li><a href="index.html#about">О нас</a></li>
+                <li><a href="tariffs.html">Тарифы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+           </nav>
+           <button class="btn-primary">Записаться</button> 
+        </div>
+    </header>
+  <!-- Форма заявки -->
+  <section class="contact-form">
+    <div class="container">
+      <h1>Решил стать разработчиком?</h1>
+     <form>
+        <label for="name">Ваше имя:</label>
+        <input type="text" id="name" name="name" required>
+  
+        <label for="phone">Телефон:</label>
+        <input type="tel" id="phone" name="phone" required>
+  
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+  
+        <label for="message">Сообщение:</label>
+        <textarea id="message" name="message" required></textarea>
+  
+        <button type="submit">Отправить заявку</button>
+    </form>
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

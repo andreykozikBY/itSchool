@@ -1,0 +1,258 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Roboto", "Arial", sans-serif;
+    color: #333;
+}
+.logo img {
+  width: 100px;          
+  height: 100px;         
+  vertical-align: middle; 
+  margin-right: 10px;    
+}
+.logo{
+    font-weight: bolder;
+    font-size: 30px;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.btn-primary{
+    background-color: #2c3e50;
+    color: white;
+    border-radius: 6px;
+    padding: 12px 32px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+.btn-primary:hover {
+  background-color: #4e6c8a;
+}
+.btn-large{
+    background-color: #2c3e50;
+    color: white;
+    border-radius: 6px;
+    padding: 16px 48px;
+    font-size: 1.125rem;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+.btn-large:hover {
+  background-color: #4e6c8a;
+}
+.header{
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+.nav-menu{
+    display: flex;
+    list-style: none;
+    gap:30px;
+    justify-content: center;
+}
+
+.nav-menu li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+.nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffd700;
+    transform: translateY(-2px);
+}
+
+.nav a:active {
+    background: rgba(235, 255, 54, 0.3);
+}
+.hero{
+    background: linear-gradient(to bottom right, rgb(255, 251, 1), rgb(235, 243, 150));
+    color:black;
+    padding: 100px 20px;
+    text-align: center;
+}
+.hero h1{
+    font-size: 3rem;
+    padding-bottom: 20px;
+}
+.hero-subtitle{
+    font-size: 1.25rem;
+    padding-bottom: 40px;
+    opacity: 0.9;
+}
+.features{
+    background-color: #f9f9f9;
+    padding: 80px 20px;
+}
+.section-title{
+    font-size: 2.5rem;
+    text-align: center;
+    padding-bottom: 60px;
+    color:#333;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.card{
+    flex: 1 1 300px;
+    max-width: 400px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 30px;
+    text-align: center;
+}
+.card h3{
+    font-size: 1.5rem;
+    padding-bottom: 15px;
+    color: #667eea;
+}
+.card p{
+    color:#666;
+    font-size: 1.125rem;
+}
+.card img {
+  width: 80px;              
+  height: 80px;            
+  border-radius: 30%;       
+  object-fit: cover;        
+  margin: 0 auto 20px;      
+  display: block;          
+}
+@media(max-width: 768px){
+    .header .container{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .nav-menu{
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+    .hero h1{
+        font-size: 2rem;
+    }
+    .hero-subtitle{
+        font-size: 1rem;
+    }
+    .card{
+        flex: 1 1 100%;
+    }
+}
+.reviews {
+    padding: 80px 20px;
+    background: white;
+}
+.contact-form{
+    background-color: #f9f9f9;
+    padding: 80px 20px;
+}
+.contact-form h1{
+    text-align: center;
+    padding-bottom: 40px;
+}
+.contact-form form{
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.contact-form label{
+    display: block;
+    padding-top: 20px;
+    padding-bottom: 8px;
+    color: #333;
+    font-size: 1rem;
+}
+.contact-form input, .contact-form textarea{
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+.contact-form textarea {
+  resize: vertical;
+  min-height: 100px; 
+}
+.contact-form button{
+    width: 100%;
+    margin-top: 20px;
+    background-color: #2c3e50;
+    color: white;
+    border-radius: 6px;
+    padding: 16px 48px;
+    font-size: 1.125rem;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+.tariffs{
+    background: white;
+    padding: 80px 20px;
+}
+.tariffs h1{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.calculator{
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 400px;
+    margin: 0 auto 40px;
+}
+.calculator input{
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #667eea;
+    border-radius: 6px;
+    font-size: 1.25rem;
+}
+.result{
+    padding-top: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+.price{
+    font-size: 2rem;
+    font-weight: bold;
+    color: #667eea;
+    margin-bottom: 15px;
+}
+.tariff-card ul{
+    text-align: left;
+    padding-top: 15px;
+    padding-left: 20px;
+}
+.tariff-card li{
+    text-align: left;
+    padding-bottom: 10px;
+}
+.tariff-card.selected {
+  border: 3px solid #ffff00;  
+  box-shadow: 0 0 20px rgba(141, 161, 76, 0.3);  
+}
